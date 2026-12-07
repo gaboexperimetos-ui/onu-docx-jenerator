@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Position Paper · Estudio MUN</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="scrim" id="scrim"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="logo">PP</div>
+        <div class="brand">
+          <strong>Position Paper</strong>
+          <small>estudio MUN</small>
+        </div>
+        <button class="icon-btn side-close" id="sideClose" title="Cerrar">✕</button>
+      </div>
+
+      <button class="new-chat" id="newChat">
+        <span class="plus">+</span> Nuevo paper
+      </button>
+
+      <div class="side-search">
+        <input id="historyFilter" type="search" placeholder="Buscar en el historial…" autocomplete="off">
+      </div>
+
+      <div class="side-section">
+        <div class="side-title">Historial</div>
+        <div class="history" id="history"></div>
+      </div>
+
+      <div class="side-foot">
+        <div class="status-list" id="statusList">
+          <div class="status-row"><span class="dot"></span> comprobando…</div>
+        </div>
+        <div class="side-actions">
+          <button class="ghost" id="themeBtn" title="Cambiar tema">◐ Tema</button>
+          <button class="ghost" id="clearHistory" title="Borrar historial">⌫ Limpiar</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu" id="menuBtn" title="Menú">☰</button>
+        <div class="top-title" id="topTitle">Nuevo position paper</div>
+        <div class="top-right">
+          <span class="pill" id="modelPill">modelo…</span>
+          <select id="modelSelect" class="model-select" title="Modelo de redacción"></select>
+        </div>
+      </header>
+
+      <section class="chat" id="chat"></section>
+
+      <footer class="composer">
+        <div class="composer-inner">
+          <div class="attach-row" id="attachRow"></div>
+          <div class="input-wrap" id="dropZone">
+            <textarea id="input" rows="1" placeholder="Pega las especificaciones o adjunta el documento…"></textarea>
+            <button id="send" class="send" title="Generar (Ctrl/⌘ + Enter)">➤</button>
+          </div>
+          <div class="composer-foot">
+            <label class="filebtn">📎 Adjuntar<input id="file" type="file" accept=".md,.markdown,.txt,.docx,.pdf" hidden></label>
+            <label class="check"><input id="webToggle" type="checkbox" checked> Buscar en la web</label>
+            <label class="check"><input id="openToggle" type="checkbox" checked> Abrir docx</label>
+            <span class="counter" id="counter">0</span>
+            <span class="hint">Ctrl/⌘ + Enter</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

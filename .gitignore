@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups y temporales
+*.bak
+*.bak-*
+data/*.bak-*
+
+# Secretos / credenciales (nunca se suben)
+.env
+*.env
+credentials.json
+*.credentials.json
+
+# Salida de la app
+uploads/
+pp-work/
+*.docx
+*.pdf

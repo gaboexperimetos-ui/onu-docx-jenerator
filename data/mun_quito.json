@@ -1,0 +1,937 @@
+{
+  "meta": {
+    "title": "Base MUN Quito — conferencias, comités, temas y Escuela Álamos",
+    "updated": "2026-12-06",
+    "header": "Circuito MUN Quito: CAMINU (Colegio Americano de Quito, afiliado THIMUN, desde 1994), SPELLMUN (Cardenal Spellman), La Dolorosa, JEZREEL, IMUN Ecuador, AIMUN, NEWTONU y HACIA (Harvard). Escuela: Unidad Educativa Álamos (Corporación Arrayanes Álamos); club: Club de Diplomacia Arrayalamos; modelo propio: CAA MNU. Participación documentada: CAMINU XXV (2019), XXVI (2020), XXVII (2021), XXVIII (2022), XXIX (2023); TOMONU XXI (2018) y AIMUN Ibarra 2023. El corpus incluye 37 fichas de edición con agendas oficiales de CAMINU XXV (2019), XXIX (2023) y XXXI (2025), más TOMONU XXI y AIMUN 2023, y 54 fuentes citables.",
+    "note": "Corpus curado para RAG híbrido. Cada entrada lleva fuente y URL. Verificar fechas antes de citar."
+  },
+  "school": [
+    {
+      "title": "Unidad Educativa Álamos (Corporación Arrayanes Álamos)",
+      "text": "Institución educativa de Quito, Pichincha, Ecuador, parte de la Corporación Arrayanes Álamos (creada en 1998). Sitio oficial arrayanesalamos.edu.ec. Cuenta con un Club de Diplomacia llamado 'Club de Diplomacia Arrayalamos' que participa en modelos de Naciones Unidas.",
+      "tags": "escuela colegio Álamos Arrayanes Quito club diplomacia",
+      "source": "arrayanesalamos.edu.ec",
+      "url": "https://arrayanesalamos.edu.ec/es/alamos"
+    },
+    {
+      "title": "CAA MNU — Colegio Arrayanes Model United Nations (modelo propio)",
+      "text": "La Unidad Educativa Arrayanes-Álamos organiza su propio modelo de Naciones Unidas, el CAA MNU (Colegio Arrayanes Model United Nations). Se registra al menos la segunda edición, inaugurada un jueves 5 de marzo, con ceremonia de apertura. Es el evento MUN interno de la escuela.",
+      "tags": "CAA MNU Colegio Arrayanes Model United Nations modelo propio segunda edición",
+      "source": "Facebook Imbabura en Línea / YouTube Álamos",
+      "url": "https://www.facebook.com/imbaburaenlineacom/videos/902142989231046"
+    },
+    {
+      "title": "Participaciones del Club de Diplomacia Arrayalamos: CAMINU XXV–XXIX",
+      "text": "Registro público de participaciones del Programa de Liderazgo y Debate / Club de Diplomacia Arrayalamos: CAMINU XXV (noviembre 2019, tema 'La erradicación de la pobreza multidimensional a través de la cooperación internacional'), CAMINU XXVI (2020, edición virtual), CAMINU XXVII (2021), CAMINU XXVIII (2022, más de 300 estudiantes) y CAMINU XXIX (2023, tema 'Paz, justicia y desarrollo. Posibles efectos futuros de la tecnología en el bienestar mundial'). También participó en TOMONU XXI (2018) y en AIMUN Ibarra 2023. No hay detalle público de qué comité y país representó cada delegado de Álamos en cada edición; eso requiere los programas o registros internos del club.",
+      "tags": "Arrayalamos CAMINU XXV XXVI XXVII XXVIII XXIX 2019 2020 2021 2022 2023 TOMONU XXI AIMUN participación delegados",
+      "source": "Facebook Colegio Los Arrayanes / Unidad Educativa Álamos",
+      "url": "https://www.facebook.com/colearrayanes/posts/el-programa-de-liderazgo-y-debate-concluy%C3%B3-sus-participaciones-del-presente-a%C3%B1o-/4517861664945785/"
+    },
+    {
+      "title": "Límite del historial público de la escuela",
+      "text": "Ya hay detalle oficial de los comités y temas de CAMINU XXIX (2023) y CAMINU XXXI (2025), y de la participación de Álamos en TOMONU XXI (2018) y AIMUN Ibarra 2023. Lo que sigue sin estar público es la asignación exacta de comité, país y tema de cada delegado de Álamos por edición. Para completar eso hay que usar los programas/guías de estudio de cada conferencia o los registros internos del club.",
+      "tags": "historial comités temas escuela Álamos registro público límite",
+      "source": "nota interna",
+      "url": ""
+    }
+  ],
+  "conferences": [
+    {
+      "title": "CAMINU — Colegio Americano Modelo Internacional de Naciones Unidas",
+      "text": "El modelo de Naciones Unidas más grande y antiguo del Ecuador, organizado por el Colegio Americano de Quito. La primera edición, CAMINU I, se realizó en 1994 (en 2024 se conmemoraron 30 años) y está afiliado a la Fundación THIMUN. Tema de CAMINU XXXI: 'Building a Legacy: Diversity as the Foundation for International Cooperation and Global Solutions'. CAMINU XXIX (noviembre 2023): 24 colegios y 300 estudiantes, en torno a 'Paz, justicia y desarrollo. Posibles efectos futuros de la tecnología en el bienestar mundial'. CAMINU XXVIII (noviembre 2022) giró sobre 'Empoderar a los jóvenes...'. Reúne colegios de Quito, Ibarra y Guayaquil. Ojo: la numeración de edición y el año calendario no siempre coinciden (año escolar), así que conviene verificar cada edición.",
+      "tags": "CAMINU Colegio Americano Quito THIMUN modelo internacional naciones unidas XXXI XXIX XXVIII 1994 CAMINU I",
+      "source": "caminu.wixsite.com / FCAQ / Wikipedia",
+      "url": "https://caminu.wixsite.com/caminu-xxx"
+    },
+    {
+      "title": "Comités de CAMINU (español e inglés)",
+      "text": "CAMINU ofrece comités en español e inglés. En español: Consejo de Seguridad, UN Women, ACNUR, UNESCO, AG3 SOCHUM, CESCR, SPECPOL, PNUMA y OEA Jr. En inglés: Human Rights Council, Council of Europe, International Court of Justice (CIJ/ICJ), High Commissioner for Refugees (ACNUR) e International Labour Organization (ILO/OIT), entre otros.",
+      "tags": "CAMINU comités Consejo de Seguridad UN Women ACNUR UNESCO SOCHUM CESCR SPECPOL PNUMA OEA Human Rights Council CIJ OIT",
+      "source": "caminu.wixsite.com",
+      "url": "https://caminu.wixsite.com/caminu-xxx/committees-1"
+    },
+    {
+      "title": "SPELLMUN — Cardenal Spellman, Quito",
+      "text": "Modelo de Naciones Unidas del colegio Cardenal Spellman en Quito, realizado del 8 al 10 de enero de 2026. Sus comités se desarrollan íntegramente en inglés y participan delegaciones de Ambato y Quito. Es uno de los modelos bilingües de referencia en la capital.",
+      "tags": "SPELLMUN Cardenal Spellman Quito enero 2026 inglés bilingüe",
+      "source": "Instagram / Facebook Colegio San Gabriel",
+      "url": "https://www.instagram.com/p/DTiuQpCkcfz"
+    },
+    {
+      "title": "'La Dolorosa' Model of United Nations — Quito",
+      "text": "Modelo de Naciones Unidas de la Unidad Educativa La Dolorosa, en Quito, realizado del 22 al 24 de enero de 2026, con alrededor de 200 participantes.",
+      "tags": "La Dolorosa Model United Nations Quito enero 2026",
+      "source": "mymun / muntada",
+      "url": "http://www.muntada.net/lista171.html"
+    },
+    {
+      "title": "JEZREEL International School Model United Nations — Quito",
+      "text": "Modelo de Naciones Unidas del colegio Jezreel International School en Quito, realizado del 26 al 28 de febrero de 2026.",
+      "tags": "JEZREEL International School Model United Nations Quito febrero 2026",
+      "source": "mymun / muntada",
+      "url": "http://www.muntada.net/lista171.html"
+    },
+    {
+      "title": "International Model United Nations of Ecuador (IMUN) — Quito",
+      "text": "Conferencia internacional de Naciones Unidas en Quito, del 15 al 17 de octubre de 2026, con costo de inscripción de USD 40.",
+      "tags": "International Model United Nations Ecuador IMUN Quito octubre 2026",
+      "source": "mymun",
+      "url": "https://mymun.com/conferences/ecuador"
+    },
+    {
+      "title": "AIMUN — Pensionado Atahualpa, Quito",
+      "text": "Modelo de Naciones Unidas AIMUN de la Unidad Educativa Internacional Pensionado Atahualpa, en Quito, celebrado los días 16, 17 y 18 de mayo.",
+      "tags": "AIMUN Pensionado Atahualpa Quito mayo modelo naciones unidas",
+      "source": "pensionadoatahualpa.edu.ec",
+      "url": "https://pensionadoatahualpa.edu.ec/web/aimun"
+    },
+    {
+      "title": "NEWTONU XVI — Quito",
+      "text": "Modelo de Naciones Unidas NEWTONU, decimosexta edición, en Quito, del 11 al 13 de febrero de 2027.",
+      "tags": "NEWTONU XVI Quito febrero 2027",
+      "source": "modeldiplomat",
+      "url": "https://modeldiplomat.com/conferences/mun/el-oro-mun-2026"
+    },
+    {
+      "title": "HACIA (Harvard) — Quito 2020",
+      "text": "La Cumbre de las Américas HACIA de la Asociación Harvard para el Cultivo de la Democracia Interamericana se realizó en Quito del 11 al 15/16 de marzo de 2020, con más de 500 estudiantes de 10+ países y 16 comités centrados en organismos latinoamericanos (OEA, MERCOSUR, OPS, Corte Interamericana), mitad en español y mitad en inglés.",
+      "tags": "HACIA Harvard Quito 2020 OEA MERCOSUR OPS Corte Interamericana comités bilingüe",
+      "source": "allamericanmun.com",
+      "url": "https://www.allamericanmun.com/hacia"
+    },
+    {
+      "title": "NMUN Latin America — Quito 2010",
+      "text": "National Model United Nations (NMUN) realizó su edición de América Latina en Quito del 10 al 17 de enero de 2010, con mensaje del Secretario General de la ONU. Es antecedente del circuito internacional de MUN en Ecuador.",
+      "tags": "NMUN Latin America Quito 2010 National Model United Nations",
+      "source": "nmun.org",
+      "url": "https://www.nmun.org/assets/documents/conference-archives/latin-america-2010/la10-program-web.pdf"
+    }
+  ],
+  "committees": [
+    {
+      "title": "Consejo de Seguridad (UNSC)",
+      "text": "Órgano ejecutivo de la ONU con 15 miembros (5 permanentes con veto: China, Francia, Rusia, Reino Unido, EE. UU.; 10 no permanentes). Trata paz y seguridad internacional, sanciones, misiones de paz y amenazas a la paz. En MUN suele tener poder de veto y sesiones de crisis.",
+      "tags": "Consejo de Seguridad UNSC veto paz seguridad sanciones",
+      "source": "Carta de la ONU",
+      "url": "https://www.un.org/securitycouncil/es"
+    },
+    {
+      "title": "Asamblea General y sus seis comisiones",
+      "text": "La Asamblea General es el órgano deliberativo con los 193 Estados miembros. Sus seis comisiones: 1ª DISEC (Desarme y Seguridad Internacional), 2ª ECOFIN (Asuntos Económicos y Financieros), 3ª SOCHUM (Asuntos Sociales, Humanitarios y Culturales), 4ª SPECPOL (Política Especial y Descolonización), 5ª (Administrativa y Presupuestaria) y 6ª (Jurídica).",
+      "tags": "Asamblea General DISEC ECOFIN SOCHUM SPECPOL comisiones ONU",
+      "source": "ONU",
+      "url": "https://www.un.org/es/ga/"
+    },
+    {
+      "title": "ECOSOC — Consejo Económico y Social",
+      "text": "Órgano de la ONU que coordina los asuntos económicos, sociales y ambientales, los ODS y las agencias especializadas. Comité habitual en MUN para desarrollo sostenible, empleo y política social.",
+      "tags": "ECOSOC Consejo Económico y Social ODS desarrollo sostenible",
+      "source": "ONU",
+      "url": "https://www.un.org/ecosoc/es"
+    },
+    {
+      "title": "UN Women / ONU Mujeres",
+      "text": "Entidad de la ONU para la igualdad de género y el empoderamiento de las mujeres. Temas típicos: brecha de género en educación y STEM, violencia de género, participación política y económica de las mujeres.",
+      "tags": "UN Women ONU Mujeres género igualdad STEM violencia participación política",
+      "source": "ONU Mujeres",
+      "url": "https://www.unwomen.org/es"
+    },
+    {
+      "title": "ACNUR — Alto Comisionado de las Naciones Unidas para los Refugiados",
+      "text": "Agencia de la ONU para protección de refugiados, desplazados y apátridas. Temas típicos: crisis migratoria, asilo, protección internacional y derechos de personas refugiadas.",
+      "tags": "ACNUR refugiados migración asilo desplazados protección internacional",
+      "source": "ACNUR",
+      "url": "https://www.acnur.org"
+    },
+    {
+      "title": "UNICEF — Fondo de las Naciones Unidas para la Infancia",
+      "text": "Agencia de la ONU para derechos de la niñez y adolescencia. Temas típicos: educación, salud infantil, protección frente a la violencia y trabajo infantil.",
+      "tags": "UNICEF infancia niñez adolescencia educación salud protección",
+      "source": "UNICEF",
+      "url": "https://www.unicef.org/es"
+    },
+    {
+      "title": "UNESCO — Educación, Ciencia y Cultura",
+      "text": "Organismo de la ONU para educación, ciencias, cultura y comunicación. Temas típicos: patrimonio cultural, educación inclusiva, alfabetización, libertad de prensa y ética de la IA.",
+      "tags": "UNESCO educación ciencia cultura patrimonio libertad de prensa IA",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/es"
+    },
+    {
+      "title": "PNUMA — Programa de las Naciones Unidas para el Medio Ambiente",
+      "text": "Programa de la ONU para el medio ambiente. Temas típicos: cambio climático, financiamiento climático, biodiversidad, plásticos y transición energética.",
+      "tags": "PNUMA UNEP medio ambiente cambio climático financiamiento climático biodiversidad",
+      "source": "PNUMA",
+      "url": "https://www.unep.org/es"
+    },
+    {
+      "title": "OMS — Organización Mundial de la Salud",
+      "text": "Agencia de la ONU para la salud pública. Temas típicos: salud mental, pandemias, cobertura sanitaria universal y determinantes sociales de la salud.",
+      "tags": "OMS WHO salud pública salud mental pandemias cobertura universal",
+      "source": "OMS",
+      "url": "https://www.who.int/es"
+    },
+    {
+      "title": "OEA — Organización de los Estados Americanos",
+      "text": "Organismo regional de las Américas. Temas típicos: democracia, derechos humanos, desinformación, seguridad hemisférica y cooperación regional. En MUN aparece como 'OEA' u 'OEA Jr.'.",
+      "tags": "OEA Organización Estados Americanos democracia desinformación derechos humanos regional",
+      "source": "OEA",
+      "url": "https://www.oas.org/es/"
+    },
+    {
+      "title": "Human Rights Council / Consejo de Derechos Humanos",
+      "text": "Consejo intergubernamental de la ONU que examina situaciones de derechos humanos y emite resoluciones y recomendaciones. Comité frecuente en modelos bilingües.",
+      "tags": "Human Rights Council Consejo Derechos Humanos ONU resoluciones",
+      "source": "OHCHR",
+      "url": "https://www.ohchr.org/es/hr-body/human-rights-council"
+    },
+    {
+      "title": "CIJ / ICJ — Corte Internacional de Justicia",
+      "text": "Órgano judicial principal de la ONU que resuelve controversias entre Estados y emite opiniones consultivas. En MUN se simula como comité jurídico con casos y alegatos.",
+      "tags": "CIJ ICJ Corte Internacional de Justicia jurídico controversias opiniones consultivas",
+      "source": "CIJ",
+      "url": "https://www.icj-cij.org/es"
+    },
+    {
+      "title": "CESCR — Pacto de Derechos Económicos, Sociales y Culturales",
+      "text": "Comité de la ONU que supervisa el Pacto Internacional de Derechos Económicos, Sociales y Culturales. Temas: derecho a la educación, salud, vivienda, trabajo y nivel de vida adecuado.",
+      "tags": "CESCR derechos económicos sociales culturales pacto educación salud vivienda trabajo",
+      "source": "OHCHR",
+      "url": "https://www.ohchr.org/es/treaty-bodies/cescr"
+    },
+    {
+      "title": "ILO / OIT — Organización Internacional del Trabajo",
+      "text": "Agencia de la ONU para el trabajo decente. Temas: trabajo infantil, empleo juvenil, informalidad, seguridad laboral y diálogo social.",
+      "tags": "ILO OIT trabajo decente empleo juvenil trabajo infantil informalidad",
+      "source": "OIT",
+      "url": "https://www.ilo.org/es"
+    },
+    {
+      "title": "Council of Europe / Consejo de Europa",
+      "text": "Organización regional europea para derechos humanos y democracia. Temas: estado de derecho, libertad de expresión, protección de datos e inteligencia artificial.",
+      "tags": "Council of Europe Consejo Europa derechos humanos estado de derecho IA",
+      "source": "Council of Europe",
+      "url": "https://www.coe.int/es/web/about-us"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Seguridad internacional y desarme",
+      "text": "Tema clásico de la Primera Comisión y del Consejo de Seguridad: no proliferación nuclear, armas pequeñas, ciberseguridad y conflictos armados. Fuentes: ONU Desarme, UNODA, SIPRI.",
+      "tags": "seguridad internacional desarme no proliferación nuclear armas ciberseguridad conflicto",
+      "source": "UNODA",
+      "url": "https://www.un.org/disarmament/es/"
+    },
+    {
+      "title": "Cambio climático y financiamiento climático",
+      "text": "Tema de PNUMA, Segunda Comisión y cumbres COP: mitigación, adaptación, pérdidas y daños, y financiamiento para países en desarrollo. Fuentes: UNFCCC, PNUMA, IPCC.",
+      "tags": "cambio climático financiamiento climático COP adaptación mitigación pérdidas y daños PNUMA",
+      "source": "UNFCCC",
+      "url": "https://unfccc.int/es"
+    },
+    {
+      "title": "Igualdad de género y educación STEM",
+      "text": "Tema de ONU Mujeres y SOCHUM: brecha de género en ciencia y tecnología, acceso de las niñas a STEM, estereotipos y participación económica. Fuentes: ONU Mujeres, UNESCO, UNICEF.",
+      "tags": "género igualdad STEM niñas educación ciencia tecnología ONU Mujeres",
+      "source": "ONU Mujeres",
+      "url": "https://www.unwomen.org/es"
+    },
+    {
+      "title": "Migración, refugio y desplazamiento",
+      "text": "Tema de ACNUR y la Asamblea General: crisis migratoria, asilo, protección de refugiados y desplazados internos. Fuentes: ACNUR, OIM, Pacto Mundial sobre Refugiados.",
+      "tags": "migración refugio refugiados desplazamiento asilo ACNUR OIM",
+      "source": "ACNUR",
+      "url": "https://www.acnur.org/es"
+    },
+    {
+      "title": "Salud mental y salud pública",
+      "text": "Tema de la OMS y SOCHUM: salud mental adolescente, prevención, acceso a servicios y estigma. Fuentes: OMS, UNICEF, OPS.",
+      "tags": "salud mental salud pública adolescentes OMS prevención estigma",
+      "source": "OMS",
+      "url": "https://www.who.int/es/health-topics/mental-health"
+    },
+    {
+      "title": "Ciberseguridad y amenazas a la paz",
+      "text": "Tema del Consejo de Seguridad y DISEC: ciberataques a infraestructura crítica, normas de comportamiento estatal en el ciberespacio y gobernanza de Internet. Fuentes: ONU, UIT, UNODA.",
+      "tags": "ciberseguridad ciberataques infraestructura crítica ciberespacio gobernanza internet",
+      "source": "UIT",
+      "url": "https://www.itu.int/es/Pages/default.aspx"
+    },
+    {
+      "title": "Desinformación y estabilidad democrática",
+      "text": "Tema de OEA, UNESCO y Consejo de Derechos Humanos: desinformación, libertad de expresión, alfabetización mediática y elecciones. Fuentes: UNESCO, OEA, Relatoría de Libertad de Expresión.",
+      "tags": "desinformación democracia libertad de expresión alfabetización mediática elecciones OEA UNESCO",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/es/communication-information"
+    },
+    {
+      "title": "Hambre cero y ODS / Agenda 2030",
+      "text": "Tema de ECOSOC y la Segunda Comisión: seguridad alimentaria, pobreza, ODS y financiamiento del desarrollo. Fuentes: FAO, PMA, PNUD.",
+      "tags": "hambre cero ODS agenda 2030 seguridad alimentaria pobreza desarrollo FAO PMA PNUD",
+      "source": "ONU",
+      "url": "https://www.un.org/sustainabledevelopment/es/"
+    },
+    {
+      "title": "Patrimonio cultural y tecnología",
+      "text": "Tema de UNESCO: preservación del patrimonio cultural material e inmaterial, digitalización y uso de inteligencia artificial para conservación. Fuentes: UNESCO Patrimonio Mundial.",
+      "tags": "patrimonio cultural UNESCO digitalización inteligencia artificial conservación",
+      "source": "UNESCO",
+      "url": "https://whc.unesco.org/es/"
+    },
+    {
+      "title": "Gobernanza de la inteligencia artificial",
+      "text": "Tema emergente en la Asamblea General, UNESCO y Consejo de Europa: ética de la IA, armas autónomas, sesgos algorítmicos y cooperación internacional. Fuentes: UNESCO, ONU, OCDE.",
+      "tags": "inteligencia artificial gobernanza ética IA armas autónomas sesgos UNESCO",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/es/artificial-intelligence"
+    },
+    {
+      "title": "Terrorismo y seguridad",
+      "text": "Tema de la Sexta Comisión y el Consejo de Seguridad: lucha contra el terrorismo, financiamiento, radicalización y cooperación internacional. Fuentes: UNODC, Comité contra el Terrorismo.",
+      "tags": "terrorismo seguridad lucha financiamiento radicalización UNODC",
+      "source": "UNODC",
+      "url": "https://www.unodc.org/unodc/es/terrorism.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ONU — Portal oficial en español",
+      "text": "Punto de entrada a todos los órganos, agencias, documentos y noticias de las Naciones Unidas. Útil para antecedentes, resoluciones y mandatos.",
+      "tags": "ONU Naciones Unidas portal oficial documentos resoluciones",
+      "source": "ONU",
+      "url": "https://www.un.org/es/"
+    },
+    {
+      "title": "Carta de las Naciones Unidas",
+      "text": "Texto fundacional de la ONU: propósitos, principios, miembros, órganos y procedimientos. Base jurídica para cualquier posición en MUN.",
+      "tags": "Carta ONU derecho internacional principios órganos miembros",
+      "source": "ONU",
+      "url": "https://www.un.org/es/about-us/un-charter"
+    },
+    {
+      "title": "Asamblea General de la ONU",
+      "text": "Órgano deliberativo con los 193 Estados miembros y sus seis comisiones. Fuente para debates generales, resoluciones y agenda.",
+      "tags": "Asamblea General ONU comisiones resoluciones 193 Estados",
+      "source": "ONU",
+      "url": "https://www.un.org/es/ga/"
+    },
+    {
+      "title": "Consejo de Seguridad de la ONU",
+      "text": "Órgano de paz y seguridad con 15 miembros y derecho de veto. Fuente para sanciones, misiones de paz y crisis.",
+      "tags": "Consejo de Seguridad ONU veto sanciones paz misiones",
+      "source": "ONU",
+      "url": "https://www.un.org/securitycouncil/es"
+    },
+    {
+      "title": "ECOSOC — Consejo Económico y Social",
+      "text": "Coordina asuntos económicos, sociales y ambientales y las agencias especializadas. Fuente para desarrollo sostenible y política social.",
+      "tags": "ECOSOC económico social ambiental desarrollo sostenible agencias",
+      "source": "ONU",
+      "url": "https://www.un.org/ecosoc/es"
+    },
+    {
+      "title": "Objetivos de Desarrollo Sostenible (Agenda 2030)",
+      "text": "Los 17 ODS con metas e indicadores. Fuente transversal para comités económicos, sociales y ambientales.",
+      "tags": "ODS Agenda 2030 objetivos desarrollo sostenible metas indicadores",
+      "source": "ONU",
+      "url": "https://www.un.org/sustainabledevelopment/es/"
+    },
+    {
+      "title": "UNFCCC — Convención Marco sobre el Cambio Climático",
+      "text": "Tratado y cumbres COP sobre clima, mitigación, adaptación y financiamiento climático. Fuente para PNUMA y Segunda Comisión.",
+      "tags": "UNFCCC cambio climático COP mitigación adaptación financiamiento climático",
+      "source": "ONU",
+      "url": "https://unfccc.int/es"
+    },
+    {
+      "title": "ACNUR — Agencia de la ONU para los Refugiados",
+      "text": "Datos y doctrina sobre refugiados, desplazados y apátridas. Fuente para migración, asilo y protección internacional.",
+      "tags": "ACNUR refugiados desplazados asilo migración protección apátridas",
+      "source": "ACNUR",
+      "url": "https://www.acnur.org/es"
+    },
+    {
+      "title": "UNICEF — Fondo de las Naciones Unidas para la Infancia",
+      "text": "Datos e informes sobre niñez, educación, salud y protección. Fuente para comités sociales y de derechos de la infancia.",
+      "tags": "UNICEF niñez infancia educación salud protección adolescencia",
+      "source": "UNICEF",
+      "url": "https://www.unicef.org/es"
+    },
+    {
+      "title": "UNESCO — Educación, Ciencia y Cultura",
+      "text": "Informes sobre educación, patrimonio, libertad de prensa, ética de la IA y cultura. Fuente para comités de educación y cultura.",
+      "tags": "UNESCO educación ciencia cultura patrimonio libertad de prensa IA",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/es"
+    },
+    {
+      "title": "PNUMA — Programa de la ONU para el Medio Ambiente",
+      "text": "Informes ambientales, biodiversidad, plásticos y transición energética. Fuente para clima y medio ambiente.",
+      "tags": "PNUMA UNEP medio ambiente biodiversidad plásticos transición energética",
+      "source": "PNUMA",
+      "url": "https://www.unep.org/es"
+    },
+    {
+      "title": "OMS — Organización Mundial de la Salud",
+      "text": "Datos de salud pública, pandemias, salud mental y cobertura universal. Fuente para comités de salud.",
+      "tags": "OMS WHO salud pública pandemias salud mental cobertura universal",
+      "source": "OMS",
+      "url": "https://www.who.int/es"
+    },
+    {
+      "title": "OEA — Organización de los Estados Americanos",
+      "text": "Órgano regional de las Américas: democracia, derechos humanos, seguridad y cooperación. Fuente para OEA y OEA Jr.",
+      "tags": "OEA Estados Americanos democracia derechos humanos seguridad regional",
+      "source": "OEA",
+      "url": "https://www.oas.org/es/"
+    },
+    {
+      "title": "OHCHR — Oficina de Derechos Humanos y Consejo de Derechos Humanos",
+      "text": "Informes, resoluciones y mecanismos de derechos humanos. Fuente para HRC y comités de derechos.",
+      "tags": "OHCHR derechos humanos Consejo de Derechos Humanos resoluciones mecanismos",
+      "source": "OHCHR",
+      "url": "https://www.ohchr.org/es"
+    },
+    {
+      "title": "OIT — Organización Internacional del Trabajo",
+      "text": "Normas y datos sobre trabajo decente, trabajo infantil, informalidad y empleo juvenil. Fuente para comités laborales.",
+      "tags": "OIT ILO trabajo decente trabajo infantil informalidad empleo juvenil",
+      "source": "OIT",
+      "url": "https://www.ilo.org/es"
+    },
+    {
+      "title": "FAO — Organización de las Naciones Unidas para la Alimentación",
+      "text": "Datos sobre hambre, seguridad alimentaria y agricultura. Fuente para hambre cero y ODS 2.",
+      "tags": "FAO alimentación hambre seguridad alimentaria agricultura ODS 2",
+      "source": "FAO",
+      "url": "https://www.fao.org/home/es"
+    },
+    {
+      "title": "PMA — Programa Mundial de Alimentos",
+      "text": "Datos sobre inseguridad alimentaria y ayuda humanitaria. Fuente para crisis alimentarias y acción humanitaria.",
+      "tags": "PMA WFP alimentos inseguridad alimentaria ayuda humanitaria",
+      "source": "PMA",
+      "url": "https://es.wfp.org/"
+    },
+    {
+      "title": "PNUD — Programa de las Naciones Unidas para el Desarrollo",
+      "text": "Informes de desarrollo humano y cooperación. Fuente para desarrollo, pobreza y gobernanza.",
+      "tags": "PNUD UNDP desarrollo humano pobreza gobernanza cooperación",
+      "source": "PNUD",
+      "url": "https://www.undp.org/es"
+    },
+    {
+      "title": "UNODA — Oficina de Asuntos de Desarme",
+      "text": "Tratados y datos sobre desarme, no proliferación y armas. Fuente para DISEC y Consejo de Seguridad.",
+      "tags": "UNODA desarme no proliferación armas nucleares DISEC",
+      "source": "ONU",
+      "url": "https://www.un.org/disarmament/es/"
+    },
+    {
+      "title": "UIT — Unión Internacional de Telecomunicaciones",
+      "text": "Datos y normas sobre telecomunicaciones, Internet y ciberseguridad. Fuente para gobernanza digital.",
+      "tags": "UIT ITU telecomunicaciones internet ciberseguridad gobernanza digital",
+      "source": "UIT",
+      "url": "https://www.itu.int/es/Pages/default.aspx"
+    },
+    {
+      "title": "UNODC — Oficina contra la Droga y el Delito",
+      "text": "Informes sobre terrorismo, crimen organizado, drogas y corrupción. Fuente para seguridad y Sexta Comisión.",
+      "tags": "UNODC terrorismo crimen organizado drogas corrupción seguridad",
+      "source": "UNODC",
+      "url": "https://www.unodc.org/unodc/es/index.html"
+    },
+    {
+      "title": "OIM — Organización Internacional para las Migraciones",
+      "text": "Datos sobre migración, desplazamiento y movilidad. Fuente para comités de migración.",
+      "tags": "OIM IOM migración movilidad desplazamiento",
+      "source": "OIM",
+      "url": "https://www.iom.int/es"
+    },
+    {
+      "title": "CIJ — Corte Internacional de Justicia",
+      "text": "Controversias entre Estados y opiniones consultivas. Fuente para comités jurídicos y simulación de la CIJ.",
+      "tags": "CIJ ICJ Corte Internacional Justicia controversias opiniones consultivas jurídico",
+      "source": "CIJ",
+      "url": "https://www.icj-cij.org/es"
+    },
+    {
+      "title": "Noticias ONU",
+      "text": "Noticias diarias del sistema de la ONU. Fuente para datos y acontecimientos actuales con enlace verificable.",
+      "tags": "Noticias ONU actualidad prensa internacional",
+      "source": "ONU",
+      "url": "https://news.un.org/es/"
+    },
+    {
+      "title": "Cancillería del Ecuador",
+      "text": "Política exterior, comunicados y posición oficial del Ecuador. Fuente clave cuando la delegación es Ecuador.",
+      "tags": "Cancillería Ecuador política exterior posición oficial diplomacia",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.cancilleria.gob.ec/"
+    },
+    {
+      "title": "INEC — Instituto Nacional de Estadística y Censos",
+      "text": "Estadísticas oficiales de Ecuador: población, empleo, pobreza, género. Fuente para datos verificables.",
+      "tags": "INEC Ecuador estadísticas población empleo pobreza censos datos",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.ecuadorencifras.gob.ec/"
+    },
+    {
+      "title": "Banco Central del Ecuador",
+      "text": "Datos macroeconómicos, balanza de pagos, deuda y sector externo. Fuente para comités económicos.",
+      "tags": "Banco Central Ecuador macroeconomía deuda balanza comercial economía",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.bce.fin.ec/"
+    },
+    {
+      "title": "Secretaría Nacional de Planificación del Ecuador",
+      "text": "Plan Nacional de Desarrollo y planificación pública. Fuente para políticas nacionales y ODS.",
+      "tags": "Planificación Ecuador Plan Nacional de Desarrollo políticas públicas ODS",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.planificacion.gob.ec/"
+    },
+    {
+      "title": "Ministerio de Salud Pública del Ecuador",
+      "text": "Políticas y datos de salud del Ecuador. Fuente para comités de salud y OMS.",
+      "tags": "Ministerio Salud Ecuador salud pública políticas sanitarias",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.salud.gob.ec/"
+    },
+    {
+      "title": "Ministerio de Educación del Ecuador",
+      "text": "Políticas educativas y datos del sistema escolar. Fuente para educación, STEM y UNESCO.",
+      "tags": "Ministerio Educación Ecuador políticas educativas escuela STEM",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.educacion.gob.ec/"
+    },
+    {
+      "title": "Ministerio de Defensa del Ecuador",
+      "text": "Política de defensa y seguridad. Fuente para seguridad internacional y Consejo de Seguridad.",
+      "tags": "Ministerio Defensa Ecuador seguridad defensa",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.defensa.gob.ec/"
+    },
+    {
+      "title": "ONU Ecuador",
+      "text": "Agencias, programas y datos de la ONU en Ecuador. Fuente para vínculo entre la agenda global y el país.",
+      "tags": "ONU Ecuador agencias programas país cooperación",
+      "source": "ONU",
+      "url": "https://ecuador.un.org/es"
+    },
+    {
+      "title": "Portal del Gobierno del Ecuador (gob.ec)",
+      "text": "Directorio de ministerios, servicios y trámites del Estado ecuatoriano. Fuente para datos y políticas oficiales.",
+      "tags": "gob.ec Ecuador gobierno ministerios Estado servicios",
+      "source": "Gobierno del Ecuador",
+      "url": "https://www.gob.ec/"
+    },
+    {
+      "title": "THIMUN — The Hague International Model United Nations",
+      "text": "Red internacional de modelos afiliados, reglamento y estándares. CAMINU está afiliado a la THIMUN Foundation.",
+      "tags": "THIMUN La Haya modelo internacional afiliado reglamento estándares",
+      "source": "THIMUN Foundation",
+      "url": "https://www.thimun.org/"
+    },
+    {
+      "title": "UNA-USA — Model UN",
+      "text": "Guías, reglas de procedimiento y recursos para delegados y asesores. Referencia metodológica para position papers.",
+      "tags": "UNA-USA Model UN guías reglas procedimiento delegados position paper",
+      "source": "UNA-USA",
+      "url": "https://www.unausa.org/programs/model-un"
+    },
+    {
+      "title": "Best Delegate — recursos de Model UN",
+      "text": "Guías prácticas de investigación, discursos, resoluciones y posición. Referencia para redactar y preparar comités.",
+      "tags": "Best Delegate Model UN guías investigación discursos resoluciones position paper",
+      "source": "Best Delegate",
+      "url": "https://bestdelegate.com/"
+    },
+    {
+      "title": "mymun — Conferencias MUN en Ecuador",
+      "text": "Directorio actualizado de conferencias en Ecuador con fechas, ciudad y organización. Útil para elegir conferencia y verificar el calendario.",
+      "tags": "mymun Ecuador conferencias calendario Quito Guayaquil fechas",
+      "source": "mymun",
+      "url": "https://mymun.com/conferences/ecuador"
+    },
+    {
+      "title": "CAMINU — Colegio Americano Modelo Internacional de Naciones Unidas",
+      "text": "Sitio oficial de CAMINU con tema, comités, recursos y programa de cada edición. Fuente primaria para preparar una delegación.",
+      "tags": "CAMINU Colegio Americano Quito comités tema programa recursos",
+      "source": "Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx"
+    },
+    {
+      "title": "Comités de CAMINU",
+      "text": "Lista de comités en español e inglés de CAMINU (Consejo de Seguridad, UN Women, ACNUR, UNESCO, SOCHUM, CESCR, SPECPOL, PNUMA, OEA Jr., HRC, Council of Europe, CIJ, OIT).",
+      "tags": "CAMINU comités español inglés Consejo Seguridad UN Women ACNUR UNESCO SOCHUM CESCR SPECPOL PNUMA OEA HRC CIJ OIT",
+      "source": "Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/committees-1"
+    },
+    {
+      "title": "SPELLMUN — Cardenal Spellman",
+      "text": "Modelo de Naciones Unidas del colegio Cardenal Spellman (Quito), con comités íntegramente en inglés. Fuente para conferencias bilingües.",
+      "tags": "SPELLMUN Cardenal Spellman Quito inglés bilingüe comités",
+      "source": "Cardenal Spellman",
+      "url": "https://cardinalspellman.edu.ec/"
+    },
+    {
+      "title": "AIMUN — Pensionado Atahualpa",
+      "text": "Modelo de Naciones Unidas de la Unidad Educativa Internacional Pensionado Atahualpa, en Quito.",
+      "tags": "AIMUN Pensionado Atahualpa Quito modelo naciones unidas",
+      "source": "Pensionado Atahualpa",
+      "url": "https://pensionadoatahualpa.edu.ec/web/aimun"
+    },
+    {
+      "title": "HACIA — Harvard Association for the Cultivation of Inter-American Relations",
+      "text": "Cumbre de las Américas estilo Harvard realizada en Quito (2020): 16 comités, mitad español y mitad inglés, centrada en organismos latinoamericanos.",
+      "tags": "HACIA Harvard Quito OEA MERCOSUR OPS Corte Interamericana comités bilingüe",
+      "source": "All-American MUN",
+      "url": "https://www.allamericanmun.com/hacia"
+    },
+    {
+      "title": "CIA World Factbook",
+      "text": "Perfiles de países: gobierno, economía, población, geografía y relaciones exteriores. Fuente rápida para la ficha del país asignado.",
+      "tags": "CIA World Factbook países perfil gobierno economía población geografía",
+      "source": "CIA",
+      "url": "https://www.cia.gov/the-world-factbook/"
+    },
+    {
+      "title": "Banco Mundial — Datos abiertos",
+      "text": "Indicadores de desarrollo, pobreza, educación, salud y economía por país. Fuente cuantitativa para comités económicos y sociales.",
+      "tags": "Banco Mundial datos indicadores desarrollo pobreza educación salud economía",
+      "source": "World Bank",
+      "url": "https://data.worldbank.org/"
+    },
+    {
+      "title": "FMI — Fondo Monetario Internacional",
+      "text": "Informes macroeconómicos, deuda y estabilidad financiera por país. Fuente para ECOFIN y ECOSOC.",
+      "tags": "FMI IMF macroeconomía deuda estabilidad financiera ECOFIN",
+      "source": "IMF",
+      "url": "https://www.imf.org/es/Home"
+    },
+    {
+      "title": "SIPRI — Instituto Internacional de Investigación para la Paz de Estocolmo",
+      "text": "Datos sobre gasto militar, armas y conflictos. Fuente para desarme y seguridad internacional.",
+      "tags": "SIPRI gasto militar armas conflictos desarme seguridad",
+      "source": "SIPRI",
+      "url": "https://www.sipri.org/"
+    },
+    {
+      "title": "IPCC — Panel Intergubernamental sobre Cambio Climático",
+      "text": "Informes científicos sobre clima, impactos y mitigación. Fuente autoritativa para comités ambientales.",
+      "tags": "IPCC cambio climático ciencia impactos mitigación informes",
+      "source": "IPCC",
+      "url": "https://www.ipcc.ch/languages-2/spanish/"
+    },
+    {
+      "title": "PNUD — Informe sobre Desarrollo Humano",
+      "text": "Índice de Desarrollo Humano y datos por país. Fuente para desarrollo, desigualdad y bienestar.",
+      "tags": "PNUD IDH desarrollo humano índice desigualdad bienestar",
+      "source": "PNUD",
+      "url": "https://hdr.undp.org/"
+    },
+    {
+      "title": "El Universo (Ecuador)",
+      "text": "Prensa ecuatoriana. Fuente para actualidad nacional y declaraciones oficiales.",
+      "tags": "El Universo Ecuador prensa noticias actualidad",
+      "source": "El Universo",
+      "url": "https://www.eluniverso.com/"
+    },
+    {
+      "title": "El Comercio (Ecuador)",
+      "text": "Prensa ecuatoriana. Fuente para actualidad política, económica y social del país.",
+      "tags": "El Comercio Ecuador prensa noticias política economía",
+      "source": "El Comercio",
+      "url": "https://www.elcomercio.com/"
+    },
+    {
+      "title": "Primicias (Ecuador)",
+      "text": "Prensa digital ecuatoriana. Fuente para actualidad y datos recientes.",
+      "tags": "Primicias Ecuador prensa digital noticias actualidad",
+      "source": "Primicias",
+      "url": "https://www.primicias.ec/"
+    },
+    {
+      "title": "BBC Mundo",
+      "text": "Cobertura internacional en español. Fuente para contexto global y comparaciones.",
+      "tags": "BBC Mundo noticias internacionales español contexto global",
+      "source": "BBC",
+      "url": "https://www.bbc.com/mundo"
+    },
+    {
+      "title": "Deutsche Welle (DW) en español",
+      "text": "Cobertura internacional y europea. Fuente para política, economía y derechos humanos.",
+      "tags": "DW Deutsche Welle noticias internacionales Europa derechos humanos",
+      "source": "DW",
+      "url": "https://www.dw.com/es/"
+    },
+    {
+      "title": "France 24 en español",
+      "text": "Cobertura internacional. Fuente para actualidad global y análisis.",
+      "tags": "France 24 noticias internacionales actualidad análisis",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/"
+    }
+  ],
+  "editions": [
+    {
+      "title": "CAMINU XXV (noviembre 2019) — tema central y estructura",
+      "text": "Tema central: 'La erradicación de la pobreza multidimensional a través de la cooperación internacional'. Secretario General: Juan Diego Riascos; Presidente de la Asamblea General: Nicolás Pico. Comités: AG1 (Desarme y Seguridad Internacional), AG2 (Económica y Financiera), AG3 (Social, Humanitario y Cultural), Consejo de Seguridad, Corte Internacional de Justicia, Human Rights Council, ACNUR, Historical Security Council 1979, Consejo Permanente de la OEA y Consejo Interamericano para el Desarrollo Integral. Esta es la edición en la que participaron alumnos del Club de Diplomacia Arrayalamos (CAMINU XXV).",
+      "tags": "CAMINU XXV 2019 pobreza multidimensional cooperación internacional Asamblea General Consejo de Seguridad CIJ ACNUR OEA Arrayalamos",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — AG1 Desarme y Seguridad Internacional",
+      "text": "Temas: 1) Promover el cese de agresiones en Sudán y Sudán del Sur. 2) Medidas de orden jurídico para prevenir y sancionar actos terroristas en Afganistán. 3) Promover acuerdos pacíficos en el conflicto armado en Nicaragua. 4) Mecanismos para impulsar el desarme de las partes en la guerra de la cuenca del Donets (Ucrania).",
+      "tags": "CAMINU XXV 2019 AG1 desarme Sudán Sudán del Sur Afganistán terrorismo Nicaragua Ucrania Donets",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — AG2 Económica y Financiera",
+      "text": "Temas: 1) Creación, crecimiento y promoción de pymes en países en vías de desarrollo. 2) Medidas para contrarrestar el desempleo mundial. 3) Cooperación internacional para combatir flujos financieros ilícitos y retorno de activos. 4) Eficiencia de los marcos de sostenibilidad de la deuda externa en países en desarrollo.",
+      "tags": "CAMINU XXV 2019 AG2 pymes desempleo flujos financieros ilícitos deuda externa países en desarrollo",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — AG3 Social, Humanitario y Cultural",
+      "text": "Temas: 1) Soluciones a la destrucción del patrimonio cultural en Siria a manos de ISIS. 2) Garantizar los derechos de las comunidades indígenas en América Latina. 3) Fiscalización internacional de drogas, prevención del delito y del terrorismo y justicia penal. 4) Opciones de ayuda humanitaria a Venezuela.",
+      "tags": "CAMINU XXV 2019 AG3 patrimonio cultural Siria ISIS comunidades indígenas América Latina drogas terrorismo Venezuela",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Consejo de Seguridad",
+      "text": "Temas: situación en Venezuela; situación en el estrecho de Kerch; situación en los Altos del Golán; situación en Myanmar; agenda abierta.",
+      "tags": "CAMINU XXV 2019 Consejo de Seguridad Venezuela estrecho de Kerch Altos del Golán Myanmar agenda abierta",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Corte Internacional de Justicia",
+      "text": "Casos: 1) Actividades nicaragüenses en la frontera con Costa Rica (Costa Rica v. Nicaragua). 2) La caza de ballenas en el Antártico (Australia v. Japón, intervención de Nueva Zelanda). 3) Cuestiones relacionadas con la obligación de enjuiciar o extraditar (Bélgica v. Senegal).",
+      "tags": "CAMINU XXV 2019 CIJ Corte Internacional de Justicia Costa Rica Nicaragua ballenas Antártico Australia Japón Bélgica Senegal",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Human Rights Council",
+      "text": "Topics: 1) Ways to ensure the rights of disabled people around the world. 2) Mechanisms to eradicate institutional racism. 3) The prevention of violence during elections in Africa. 4) Ways to prevent the trafficking of children, torture and any other form of maltreatment.",
+      "tags": "CAMINU XXV 2019 Human Rights Council disabled people institutional racism elections Africa trafficking children torture",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — ACNUR",
+      "text": "Temas: 1) Contrarrestar el flujo de inmigrantes de África Subsahariana (Sudán del Sur, RCA, Nigeria, Burundi, RD del Congo, Mali). 2) Ayuda humanitaria a Oriente Medio (Siria, Irak, Yemen). 3) Protección de los derechos de los repatriados en Myanmar. 4) Acceso de refugiados a servicios esenciales de salud.",
+      "tags": "CAMINU XXV 2019 ACNUR África Subsahariana Oriente Medio Siria Irak Yemen Myanmar repatriados refugiados salud",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Historical Security Council 1979",
+      "text": "Situaciones: 1) The Iran Hostage Crisis. 2) Nicaragua: el alzamiento sandinista y la guerrilla Contras liderada por EE. UU. 3) La situación en Rodesia del Sur.",
+      "tags": "CAMINU XXV 2019 Historical Security Council 1979 Iran Hostage Crisis Nicaragua sandinista Contras Rodesia del Sur",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Consejo Permanente de la OEA",
+      "text": "Temas: 1) Inestabilidad política y violaciones de derechos humanos en Venezuela. 2) Fortalecimiento de las instituciones democráticas en países latinoamericanos. 3) Eliminación regional del tráfico de armas de fuego, municiones, explosivos y materiales relacionados.",
+      "tags": "CAMINU XXV 2019 OEA Consejo Permanente Venezuela instituciones democráticas tráfico de armas municiones explosivos",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXV (2019) — Consejo Interamericano para el Desarrollo Integral (CIDI)",
+      "text": "Temas: 1) Promoción del turismo en América como fuente de crecimiento económico. 2) Medidas para contrarrestar el tráfico de sustancias ilícitas. 3) Mecanismos para el cumplimiento de los Objetivos de Desarrollo Sostenible en la región.",
+      "tags": "CAMINU XXV 2019 CIDI Consejo Interamericano Desarrollo Integral turismo tráfico de sustancias ilícitas ODS",
+      "source": "CAMINU XXV — sitio oficial (vía Wayback Machine)",
+      "url": "http://web.archive.org/web/20230324220548/http://dev.fcaq.k12.ec/caminu-xxv/"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — Consejo de Seguridad (CS)",
+      "text": "Temas oficiales: 1) Mecanismos para asegurar la implementación del derecho internacional en la crisis de Myanmar. 2) Posibles mecanismos de control ante la militarización del Ártico y sus efectos al mantenimiento de la paz. 3) El impacto de la contratación de empresas militares privadas con respecto a conflictos armados y su efecto en la seguridad internacional. Presidencias: Manuela Aguirre y Camila Velasco. Contacto: comite.cs@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 Consejo de Seguridad CS Myanmar Ártico militarización empresas militares privadas PMC conflicto armado",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/consejo-de-seguridad"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — ECOSOC",
+      "text": "Temas oficiales: 1) Efecto del desarrollo tecnológico dentro del mercado laboral. 2) Influencia de los BRICS en el mercado global y posibles consecuencias a largo plazo. 3) Acciones para impulsar el apoyo económico y la plena implementación de la Agenda 2030 para el Desarrollo Sostenible. Presidencias: Isabel Paredes y Francisco Chaves. Contacto: comite.ecosoc@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 ECOSOC desarrollo tecnológico mercado laboral BRICS Agenda 2030 ODS",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/ecosoc"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — OEA",
+      "text": "Temas oficiales: 1) Medidas para combatir el tráfico de menores en América Central y el Caribe. 2) Medidas para contrarrestar la influencia de bandas delictivas en instituciones de estado en América Latina. 3) Medidas para garantizar el acceso a la información mediante medios digitales. Presidencias: Nicolas Schreckinger y Analía Alvarado. Contacto: comite.oea@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 OEA tráfico de menores América Central Caribe bandas delictivas instituciones acceso a la información medios digitales",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/oea"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — Unión Africana",
+      "text": "Temas oficiales: 1) Iniciativas de apoyo a la población desplazada internamente originaria de la región del Sahel y el Cuerno de África. 2) Déficit de control ambiental en países con sobrepoblación y altos índices de polución. 3) Medidas para mitigar el efecto de organizaciones criminales en el acceso de recursos fundamentales para la población civil. Presidencias: Alejandra Roben y Verónica Espinosa de los Monteros. Contacto: comite.ua@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 Unión Africana Sahel Cuerno de África desplazados internos control ambiental sobrepoblación polución organizaciones criminales recursos",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/la-uni%C3%B3n-africana"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — ACNUR",
+      "text": "Temas oficiales: 1) Mecanismos del normativo y jurídico de ACNUR que salvaguarden los derechos humanos de migrantes en el mar Mediterráneo. 2) Mecanismos de control y regularización de flujos migratorios mixtos mediante el uso de la tecnología. 3) Mecanismos de coordinación en materia de refugiados frente a la emergencia humanitaria en Armenia. 4) Situación de desplazados en zonas de conflictos armados. Presidencias: Ariana Delgado y Emily Villa. Contacto: comite.acnur@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 ACNUR refugiados migrantes Mediterráneo flujos migratorios mixtos Armenia desplazados conflictos armados",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/acnur"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — UNODC",
+      "text": "Temas oficiales: 1) Medidas para erradicar el comercio y creación ilegal de fentanilo. 2) Medidas para prevenir el tráfico de migrantes a nivel global. 3) Estrategias para solventar el creciente problema de grupos subversivos en Latinoamérica. Presidencias: Isabel Granja y Felipe Ochoa. Contacto: comite.unodc@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 UNODC fentanilo tráfico de migrantes grupos subversivos Latinoamérica drogas delito",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/unodc"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — Corte Penal Internacional (CPI)",
+      "text": "Casos oficiales: 1) La fiscalía contra Jean-Pierre Bemba Gombo. 2) La fiscalía contra Thomas Lubanga. Presidencias: Estefano Lombeida y Juan Sebastián Pérez. Contacto: comite.cpi@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 CPI Corte Penal Internacional Bemba Gombo Lubanga justicia penal internacional",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/cpi"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — Comité de Prevención ante Amenazas para la Humanidad (CPPH)",
+      "text": "Temas oficiales: 1) Medidas para prevenir la sobreexplotación de recursos en Asia. 2) Medidas para mantener la ciberseguridad ante el auge de la inteligencia artificial. 3) Prevención del VIH en Latinoamérica. Presidencias: Melissa Rendón y Valentina Morales. Contacto: comite.cpph@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 CPPH amenazas humanidad sobreexplotación recursos Asia ciberseguridad inteligencia artificial VIH Latinoamérica",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/comit%C3%A9-de-prevenci%C3%B3n-ante-amenazas-contra-la-humanidad"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — UN Women",
+      "text": "Temas oficiales: 1) Digital finances and economic empowerment of women. 2) Improvement in women's political participation. 3) Women underage marriage. Presidencias: Luciana Salgado y Alejandro Ponce. Contacto: comite.un.women@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 UN Women finanzas digitales empoderamiento económico participación política matrimonio infantil",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/un-women"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — DISEC",
+      "text": "Temas oficiales: 1) Prevention of cyberattacks on aging nuclear weapons. 2) Prevention of space weaponization. 3) Preventing the proliferation of nuclear weapons in the Middle East. Presidencias: Barbara Becdach y Emilia Rendón. Contacto: comite.cisd@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 DISEC desarme ciberataques armas nucleares envejecidas militarización del espacio no proliferación Oriente Medio",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/disec"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — Council of Europe",
+      "text": "Temas oficiales: 1) Access to technology regarding SDG 4 Quality Education in European countries. 2) Integration of Ukraine to the European Union. 3) Measures to promote ethical and regulatory framework for AI and automation in promoting global well-being. Presidencias: Sofía Ordoñez y Daniel Ledesma. Contacto: comite.coe@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 Council of Europe tecnología ODS 4 educación Ucrania Unión Europea IA automatización ética regulación bienestar",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/council-of-europe"
+    },
+    {
+      "title": "CAMINU XXIX (2023) — U.S. Senate",
+      "text": "Temas oficiales: 1) Measures the US government could implement to mitigate the Israel-Hamas conflict. 2) Formulation of legislative bill proposals aimed at reducing the incidence of school shootings. 3) Oversight and regulation of social media companies and accountability of governments in protecting citizens' digital rights. Presidencias: Joaquín Santamaría y Camila Mena. Contacto: comite.ussenate@fcaq.k12.ec.",
+      "tags": "CAMINU XXIX 2023 US Senate Israel Hamás tiroteos escolares redes sociales derechos digitales regulación",
+      "source": "CAMINU XXIX — sitio oficial del Colegio Americano de Quito",
+      "url": "https://sites.google.com/fcaq.k12.ec/caminu-xxix/u-s-senate"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — Consejo de Seguridad (CS)",
+      "text": "Agenda de debate oficial: 1) Medidas para suprimir la financiación basada en tráfico humano del grupo subversivo Boko Haram en Nigeria a largo plazo. 2) Evaluación de la efectividad del embargo de armas en Sudán del Sur para mitigar el estado de violencia interno y sus efectos regionales mediante nuevas estrategias. 3) Conflicto fronterizo afgano-pakistaní: estrategias para precautelar la seguridad regional y disminuir tensiones a largo plazo.",
+      "tags": "CAMINU XXXI 2025 Consejo de Seguridad CS Boko Haram Nigeria Sudán del Sur embargo de armas Afganistán Pakistán frontera",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/corte-internacional-de-justicia"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — ACNUR",
+      "text": "Agenda de debate oficial: 1) Mecanismos para abordar la problemática de la violencia sexual en campos de refugiados en el Medio Oriente. 2) Garantizar la protección y asistencia humanitaria para las minorías étnicas desplazadas de Myanmar. 3) Tácticas para garantizar la asistencia humanitaria a desplazados por el prolongado conflicto en el Sahara Occidental.",
+      "tags": "CAMINU XXXI 2025 ACNUR violencia sexual campos de refugiados Medio Oriente minorías étnicas Myanmar Sahara Occidental desplazados",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/consejo-econ%C3%B3mico-y-social"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — Corte Internacional de Justicia (CIJ)",
+      "text": "Casos oficiales: 1) Actividades armadas en el territorio del Congo (República Democrática del Congo y Uganda). 2) Delimitación marítima en el Mar Negro (Rumania vs. Ucrania). 3) Aplicación de la Convención Internacional sobre la Eliminación de todas las Formas de Discriminación Racial (Georgia vs. Federación Rusa).",
+      "tags": "CAMINU XXXI 2025 CIJ Corte Internacional de Justicia Congo Uganda Rumania Ucrania Mar Negro Georgia discriminación racial",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/first-general-assembly"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — UNESCO",
+      "text": "Agenda de debate oficial: 1) Medidas para preservar las lenguas ancestrales indígenas en América Latina y el Caribe mediante políticas enfocadas en la esfera de competencia educativa de la UNESCO. 2) Memoricidio en Nagorno-Karabaj: mecanismos para preservación cultural y restauración en conflictos armados contra grupos étnicos. 3) Día 0: reformas al programa hidrológico intergubernamental para crear soluciones duraderas a la escasez de agua global.",
+      "tags": "CAMINU XXXI 2025 UNESCO lenguas ancestrales indígenas América Latina Caribe Nagorno-Karabaj memoria cultural agua programa hidrológico",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/high-commissioner-for-refugees"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — AG3 SOCHUM",
+      "text": "Agenda de debate oficial: 1) Promoción de la diversidad cultural, étnica y de género como base para fortalecer la cooperación internacional. 2) Prevención de represión política y persecución de periodistas en Irán. 3) Protección de los derechos laborales de personas con discapacidades en México.",
+      "tags": "CAMINU XXXI 2025 AG3 SOCHUM diversidad cultural étnica género cooperación internacional periodistas Irán discapacidad derechos laborales México",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/human-rights-council"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — CESCR",
+      "text": "La página oficial del comité CESCR no publicó agenda de debate al momento de la consulta (solo procedimiento, presidencias y presentación). Presidencias: Fiorella Pesantes y Andrey Ortega. Contacto: cescr@fcaq.k12.ec. No inventar temas: verificarlos con la guía de estudio o la organización.",
+      "tags": "CAMINU XXXI 2025 CESCR derechos económicos sociales culturales agenda no publicada",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/human-settlements-programme"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — SPECPOL",
+      "text": "Agenda de debate oficial: 1) Neocolonialismo en las Antillas Menores: medidas para consolidar de forma permanente la independencia nacional frente a influencia y control externo. 2) Construcción de mecanismos para superar las barreras políticas en la eliminación de minas terrestres en la meseta iraní y parte del golfo Pérsico, en la precautelación de la seguridad civil y el mantenimiento de la paz. 3) Polinesia Francesa: colonialismo moderno como obstáculo para la libre determinación de los pueblos.",
+      "tags": "CAMINU XXXI 2025 SPECPOL neocolonialismo Antillas Menores minas terrestres meseta iraní golfo Pérsico Polinesia Francesa libre determinación",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/international-labour-organization"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — PNUMA",
+      "text": "Agenda de debate oficial: 1) Medidas para contrarrestar la crisis triple planetaria en el contexto del desarrollo tecnológico, en el retiro de polución y emisiones. 2) Construcción de un marco para responder a la crisis ambiental del incremento del nivel del mar en ciudades costeras. 3) Quebrantamiento del Convenio de Basilea: mecanismos para la restauración del hábitat en el océano de China meridional.",
+      "tags": "CAMINU XXXI 2025 PNUMA crisis triple planetaria polución emisiones nivel del mar ciudades costeras Convenio de Basilea China meridional",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/un-women"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — OEA Jr.",
+      "text": "Agenda de debate oficial: 1) Protección de la identidad cultural y los derechos indígenas frente a la minería en la Amazonia. 2) Alfabetización y educación intercultural en comunidades rurales de Guatemala. 3) Supervisión del Sistema Interamericano de Derechos Humanos: garantizar su implementación efectiva en políticas de diversidad.",
+      "tags": "CAMINU XXXI 2025 OEA Jr identidad cultural derechos indígenas minería Amazonia alfabetización educación intercultural Guatemala Sistema Interamericano",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/organizaci%C3%B3n-de-estados-americanos"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — UN Women",
+      "text": "Agenda de debate oficial: 1) Constructing strong long-lasting protection mechanisms for women's reproductive rights in the Pacific islands and territories. 2) Building a bridge between the present and the past: an overview of the CEDAW convention to target cultural practices that infringe women's rights in the Sahel African region. 3) Measures to tackle child marriage in South Asia, targeting the protection of women's right to education.",
+      "tags": "CAMINU XXXI 2025 UN Women derechos reproductivos islas del Pacífico CEDAW Sahel matrimonio infantil Asia del Sur educación",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/security-council"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — Human Rights Council",
+      "text": "Agenda de debate oficial: 1) International cooperation as a mechanism to combat human trafficking networks in Southeast Asia. 2) Prevention of the recruitment of child soldiers in Nigeria and the Lake Chad region. 3) Ensuring the protection of human rights in the Druze regions of Syria amid ongoing state-sanctioned atrocities.",
+      "tags": "CAMINU XXXI 2025 Human Rights Council trata de personas Sudeste Asiático niños soldados Nigeria lago Chad derechos humanos drusos Siria",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/us-senate"
+    },
+    {
+      "title": "CAMINU XXXI (2025) — Council of Europe",
+      "text": "Agenda de debate oficial: 1) Combating human trafficking of migrant women and children in East European countries. 2) Protecting cultural identity in civic spaces: revision of the Framework Convention for the Protection of National Minorities. 3) Building long-lasting mechanisms to combat online threats and cyberattacks against the European Union.",
+      "tags": "CAMINU XXXI 2025 Council of Europe trata de personas mujeres y niños migrantes Europa del Este minorías nacionales ciberataques Unión Europea",
+      "source": "CAMINU XXXI — sitio oficial del Colegio Americano de Quito",
+      "url": "https://caminu.wixsite.com/caminu-xxx/technology-bank-for-ledc-s"
+    },
+    {
+      "title": "TOMONU XXI (2018) — participación y menciones de Álamos",
+      "text": "Alumnos del Club ONU Arrayalamos participaron en TOMONU XXI, el modelo de Naciones Unidas del Tomás Moro International School (Quito). Daniel Oviedo, Pamela Pijal y Manuela Valdivieso obtuvieron menciones de honor en Consejo de Seguridad, AG3 y G20 Summit, respectivamente; Victoria Amador recibió una mención verbal en AG3. El proyecto TOMONU XXI se registra entre noviembre de 2017 y marzo de 2018.",
+      "tags": "TOMONU XXI 2018 Tomás Moro Arrayalamos Daniel Oviedo Pamela Pijal Manuela Valdivieso Victoria Amador Consejo de Seguridad AG3 G20",
+      "source": "Facebook Unidad Educativa Álamos / Colegio Los Arrayanes",
+      "url": "https://www.facebook.com/colearrayanes/posts/alumnos-del-club-onu-arrayalamos-tuvieron-una-destacada-participaci%C3%B3n-en-el-mode/1586735168058464/"
+    },
+    {
+      "title": "AIMUN Ibarra 2023 — participación de Arrayanes y Álamos",
+      "text": "AIMUN Ibarra se realizó el 20 y 21 de marzo de 2023 en la Unidad Educativa Internacional Pensionado Atahualpa, con 15 colegios, entre ellos Arrayanes y Álamos. Trabajó tres consejos: Consejo de Seguridad (conflicto entre Rusia y Ucrania), ECOSOC (consecuencias socioeconómicas de la ocupación de territorio palestino por los asentamientos judíos) y Human Rights Council (doctrinas neoliberales aplicadas por EE. UU. a Cuba).",
+      "tags": "AIMUN Ibarra 2023 Arrayanes Álamos Pensionado Atahualpa Rusia Ucrania ECOSOC Palestina Human Rights Council Cuba",
+      "source": "Pensionado Atahualpa — AIMUN",
+      "url": "https://pensionadoatahualpa.edu.ec/web/aimun"
+    }
+  ]
+}
