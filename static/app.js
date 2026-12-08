@@ -24,6 +24,7 @@
   const clearHistoryBtn = $("#clearHistory");
   const dropZone = $("#dropZone");
   const counter = $("#counter");
+  const kindSelect = $("#kindSelect");
 
   const STORE_HISTORY = "pp_history_v1";
   const STORE_THEME = "pp_theme";
@@ -32,11 +33,19 @@
   const state = { busy: false, spec: null, models: [], status: null, lastPayload: null, activeId: null };
   const mdStore = new WeakMap();
 
+  const KIND_LABEL = {
+    paper: "Position paper",
+    speech: "Discurso (GSL)",
+    press: "Preguntas de prensa",
+    clauses: "Cláusulas de resolución",
+  };
+
   const STEP_LABEL = {
     spec: "Leer especificaciones",
     context: "Recoger contexto",
     web: "Buscar fuentes reales",
-    draft: "Redactar position paper",
+    draft: "Redactar documento",
+    verify: "Verificar fuentes y extensión",
     genoffice: "Generar docx/pdf",
     styp: "Publicar en styp",
     google: "Publicar en Google",
@@ -251,8 +260,14 @@
     if (doc.webViewLink) actions.push('<a class="btn" href="' + esc(doc.webViewLink) + '" target="_blank" rel="noopener">Abrir Google Doc</a>');
     actions.push('<button class="btn" data-copy="1">Copiar Markdown</button>');
 
+    const checks = d.checks || {};
+    const links = checks.links || [];
+    const dead = links.filter((l) => !l.ok);
+
     const meta = [];
     if (d.model) meta.push('<span class="chip">modelo: ' + esc(d.model) + "</span>");
+    if (checks.words) meta.push('<span class="chip">' + checks.words + " palabras</span>");
+    if (links.length && !dead.length) meta.push('<span class="chip ok">' + links.length + " enlaces verificados</span>");
     if (docs.docx) meta.push('<span class="chip ok">DOCX</span>');
     if (docs.pdf) meta.push('<span class="chip ok">PDF</span>');
     if (st.note && st.note.slug) meta.push('<span class="chip ok">styp nota</span>');
@@ -265,9 +280,10 @@
     ["note", "annotation", "reminder"].forEach((k) => { if (st[k] && st[k].error) errs.push("styp " + k + ": " + st[k].error); });
     ["doc", "pdf", "draft"].forEach((k) => { const o = d.google && d.google[k]; if (o && o.error) errs.push("google " + k + ": " + o.error); });
     if (docs.errors && docs.errors.length) errs.push.apply(errs, docs.errors);
+    if (dead.length) errs.push("enlaces caídos: " + dead.slice(0, 4).map((l) => l.url).join(", ") + (dead.length > 4 ? "…" : ""));
 
     return '<div class="result" data-result>' +
-      '<div class="result-head"><span class="checkmark">✓</span> Paper generado</div>' +
+      '<div class="result-head"><span class="checkmark">✓</span> ' + esc(KIND_LABEL[d.kind] || "Documento") + " generado</div>" +
       '<div class="meta">' + meta.join("") + "</div>" +
       '<div class="result-actions">' + actions.join("") + "</div>" +
       (errs.length ? '<div class="warn">' + esc(errs.join(" · ")) + "</div>" : "") +
@@ -421,13 +437,13 @@
       '<div class="welcome">' +
         '<div class="hero-badge">Modelos de Naciones Unidas</div>' +
         "<h1>Un position paper <em>serio</em>, listo para debatir.</h1>" +
-        "<p>Pega las especificaciones o adjunta el documento. Busco fuentes reales, redacto con tu modelo y lo entrego en docx/pdf, styp y Google —el correo queda como borrador.</p>" +
+        "<p>Pega las especificaciones o adjunta el documento. Elige position paper, discurso GSL, preguntas de prensa o cláusulas: busco fuentes reales, redacto con tu modelo y lo entrego en docx/pdf, styp y Google —el correo queda como borrador.</p>" +
 
         '<div class="welcome-label">Con qué trabajo</div>' +
         '<div class="sys-panel" id="sysPanel"><div class="sys-card"><div class="sys-k">Estado</div>' +
           '<div class="sys-v">comprobando…</div><div class="sys-d">leyendo modelo, styp y Google</div></div></div>' +
 
-        '<div class="welcome-label">Comités y temas sugeridos</div>' +
+        '<div class="welcome-label">Temas reales de la base MUN Quito</div>' +
         '<div class="suggestions" id="suggestions"></div>' +
 
         '<div class="data-cols">' +
@@ -452,38 +468,53 @@
         "</div>" +
       "</div>";
 
-    const SUG = [
-      { t: "Ecuador · ONU Mujeres", s: "Niñas en educación STEM",
-        spec: "Delegación: Ecuador\nComité: ONU Mujeres\nTema: acceso de las niñas a la educación STEM\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Costa Rica · PNUMA", s: "Financiamiento climático",
-        spec: "Delegación: Costa Rica\nComité: PNUMA\nTema: financiamiento climático para países en desarrollo\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "México · Consejo de Seguridad", s: "Ciberseguridad y paz",
-        spec: "Delegación: México\nComité: Consejo de Seguridad\nTema: ciberseguridad y amenazas a la paz internacional\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Colombia · OMS", s: "Salud mental adolescente",
-        spec: "Delegación: Colombia\nComité: Organización Mundial de la Salud\nTema: salud mental en adolescentes\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Argentina · OEA", s: "Democracia y desinformación",
-        spec: "Delegación: Argentina\nComité: OEA\nTema: desinformación y estabilidad democrática\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Chile · ACNUR", s: "Crisis migratoria",
-        spec: "Delegación: Chile\nComité: ACNUR\nTema: protección de personas migrantes y refugiadas\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Perú · UNESCO", s: "Patrimonio cultural e IA",
-        spec: "Delegación: Perú\nComité: UNESCO\nTema: preservación del patrimonio cultural con inteligencia artificial\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-      { t: "Brasil · ECOSOC", s: "Hambre cero y ODS",
-        spec: "Delegación: Brasil\nComité: ECOSOC\nTema: hambre cero y cumplimiento de los ODS\nConferencia: [nombre]\nIdioma: español\nExtensión: 1000 palabras" },
-    ];
-
-    const box = $("#suggestions");
-    SUG.forEach((s) => {
-      const b = document.createElement("button");
-      b.className = "suggestion";
-      b.innerHTML = "<strong>" + esc(s.t) + "</strong><span>" + esc(s.s) + "</span>";
-      b.onclick = () => {
-        input.value = s.spec; autoResize(); updateCounter(); input.focus();
-        toast("Especificación cargada: " + s.s);
-      };
-      box.appendChild(b);
-    });
-
+    loadSuggestions();
     renderSysPanel(state.status || {});
+  }
+
+  async function loadSuggestions() {
+    const box = $("#suggestions");
+    if (!box) return;
+    box.innerHTML = '<div class="history-empty">Cargando temas reales de la base MUN…</div>';
+    let items = [];
+    try {
+      const r = await fetch("/api/suggestions?n=40");
+      const j = await r.json();
+      items = j.suggestions || [];
+    } catch (e) { items = []; }
+    if (!items.length) {
+      box.innerHTML = '<div class="history-empty">No se pudieron cargar los temas de la base MUN.</div>';
+      return;
+    }
+    let expanded = false;
+    const draw = () => {
+      const shown = expanded ? items : items.slice(0, 8);
+      box.innerHTML = "";
+      shown.forEach((s) => {
+        const b = document.createElement("button");
+        b.className = "suggestion";
+        b.title = s.topic;
+        b.innerHTML =
+          "<strong>" + esc(s.committee) + "</strong>" +
+          '<span class="sug-topic">' + esc(s.topic) + "</span>" +
+          '<em class="sug-meta">' + esc(s.conference) + (s.year ? " · " + esc(s.year) : "") +
+          " · " + esc(s.language) + "</em>";
+        b.onclick = () => {
+          input.value = s.spec; autoResize(); updateCounter(); input.focus();
+          toast("Tema cargado: " + s.committee);
+        };
+        box.appendChild(b);
+      });
+      if (!expanded && items.length > 8) {
+        const more = document.createElement("button");
+        more.className = "suggestion suggestions-more";
+        more.innerHTML = "<strong>Ver " + (items.length - 8) + " temas más</strong>" +
+          "<span>Todos los de la base MUN Quito, con comité y conferencia reales</span>";
+        more.onclick = () => { expanded = true; draw(); };
+        box.appendChild(more);
+      }
+    };
+    draw();
   }
 
   function ensureChat() { if (chat.querySelector(".welcome")) clearChat(); }
@@ -577,7 +608,7 @@
         topTitle.textContent = final.title || "Position paper";
         const id = "pp_" + Date.now();
         state.activeId = id;
-        addHistory({ id, title: final.title || "Position paper", date: new Date().toISOString(), markdown: md, model: final.model, docs: final.docs, styp: final.styp, google: final.google, sources: final.sources });
+        addHistory({ id, kind: final.kind || "paper", title: final.title || "Position paper", date: new Date().toISOString(), markdown: md, model: final.model, docs: final.docs, styp: final.styp, google: final.google, sources: final.sources, checks: final.checks });
         if (openToggle.checked && final.docs && final.docs.docx) openDoc(final.docs.docx, true);
       } else if (!streamed) {
         asst.steps.insertAdjacentHTML("beforeend", '<div class="error-box">El modelo no devolvió texto.</div>');
@@ -602,6 +633,7 @@
       spec_text: text,
       spec_path: state.spec ? state.spec.path : null,
       model: modelSelect.value || undefined,
+      kind: kindSelect ? kindSelect.value : "paper",
       web: webToggle.checked,
       open: openToggle.checked,
     };

@@ -4,9 +4,11 @@ import base64
 import json
 import os
 import subprocess
+import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+import mun_kb
 import pipeline
 
 HOST = os.environ.get("PP_HOST", "127.0.0.1")
@@ -57,6 +59,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._static(path[len("/static/"):])
         if path == "/api/status":
             return self._status()
+        if path == "/api/suggestions":
+            return self._suggestions()
         return self._send(404, "text/plain; charset=utf-8", "not found")
 
     def do_POST(self):
@@ -106,6 +110,14 @@ class Handler(BaseHTTPRequestHandler):
         except Exception as e:
             out["google"] = {"error": str(e)}
         self._json(200, out)
+
+    def _suggestions(self):
+        qs = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        try:
+            n = max(1, min(int(qs.get("n", ["40"])[0]), 200))
+        except ValueError:
+            n = 40
+        self._json(200, {"suggestions": mun_kb.suggestions(n)})
 
     def _upload(self):
         data = self._read_json()

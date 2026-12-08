@@ -78,8 +78,9 @@ cd ~/proyectos/position-paper-web
 
 - `GET /` — interfaz de chat.
 - `GET /api/status` — estado de styp, modelo y cuenta Google.
+- `GET /api/suggestions?n=40` — temas reales por edición y comité (CAMINU/TOMONU/AIMUN) para el composer.
 - `POST /api/upload` — `{name, data_b64}` → guarda el spec en `/tmp/opencode/pp-uploads/` y devuelve `path`.
-- `POST /api/position-paper` — `{spec_text | spec_path, title?, topic?}` → SSE con pasos, tokens y resultado.
+- `POST /api/position-paper` — `{spec_text | spec_path, title?, topic?, kind?, model?, web?}` → SSE con pasos, tokens y resultado. `kind`: `paper` (default), `speech` (GSL), `press` (preguntas de prensa) o `clauses` (cláusulas de resolución).
 - `POST /api/open` — `{path}` → abre el documento en GenOffice.
 
 ## Servicio systemd (opcional)

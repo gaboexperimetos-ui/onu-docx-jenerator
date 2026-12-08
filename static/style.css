@@ -378,6 +378,31 @@ body {
 .suggestion strong { display: block; font-size: 13.5px; margin-bottom: 3px; }
 .suggestion span { color: var(--muted); font-size: 12px; }
 
+.kind-select {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 5px 9px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.kind-select:hover { border-color: var(--accent); }
+.suggestion .sug-topic {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden; line-height: 1.35; margin-bottom: 6px;
+}
+.suggestion .sug-meta {
+  display: block; font-style: normal; font-size: 11px;
+  color: var(--accent); opacity: .85; letter-spacing: .02em;
+}
+.suggestions-more {
+  grid-column: 1 / -1; border-style: dashed; text-align: center;
+}
+.suggestions-more strong { margin-bottom: 2px; }
+
 /* Result card */
 .result {
   margin-top: 16px;

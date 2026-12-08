@@ -7,9 +7,11 @@ import re
 import subprocess
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 
 import google_api
 import mun_kb
@@ -518,25 +520,71 @@ def web_context(query, lang="es", limit=10):
     return "\n".join(lines)
 
 
-def build_prompt(spec, vault, styp, web="", mun=""):
-    parts = [
-        "Redacta un POSITION PAPER completo en formato Modelo de Naciones Unidas (americano).",
-        "Estructura obligatoria:",
-        "1) Encabezado: Delegación/País, Comité, Tema, Conferencia.",
-        "2) Antecedentes del tema.",
-        "3) Acciones internacionales y de la ONU previas.",
-        "4) Política y posición del país.",
-        "5) Propuestas y recomendaciones.",
-        "6) Fuentes consultadas (solo si aparecen en el contexto).",
-        "Reglas: Markdown con encabezados #; escribe en el MISMO IDIOMA que las "
-        "especificaciones; tono diplomático y formal; 800-1200 palabras; no inventes "
-        "datos verificables que no estén en el contexto; si hay CONTEXTO WEB, úsalo "
-        "para datos y antecedentes actuales y cita cada fuente con su URL en la "
-        "sección de Fuentes.",
-        "",
-        "=== ESPECIFICACIONES ===",
-        spec,
-    ]
+KINDS = {
+    "paper": {
+        "label": "Position paper",
+        "instructions": [
+            "Redacta un POSITION PAPER completo en formato Modelo de Naciones Unidas (americano).",
+            "Estructura obligatoria:",
+            "1) Encabezado: Delegación/País, Comité, Tema, Conferencia.",
+            "2) Antecedentes del tema.",
+            "3) Acciones internacionales y de la ONU previas.",
+            "4) Política y posición del país.",
+            "5) Propuestas y recomendaciones.",
+            "6) Fuentes consultadas (solo si aparecen en el contexto).",
+            "Reglas: Markdown con encabezados #; escribe en el MISMO IDIOMA que las "
+            "especificaciones; tono diplomático y formal; 800-1200 palabras; no inventes "
+            "datos verificables que no estén en el contexto; si hay CONTEXTO WEB, úsalo "
+            "para datos y antecedentes actuales y cita cada fuente con su URL en la "
+            "sección de Fuentes.",
+        ],
+    },
+    "speech": {
+        "label": "Discurso (GSL)",
+        "instructions": [
+            "Redacta un DISCURSO DE APERTURA para la Lista de Oradores (GSL) que el "
+            "delegado pueda leer en comité.",
+            "Estructura: 1) Saludo protocolar (presidencia y delegaciones). "
+            "2) Presentación del país y del tema. 3) Posición oficial y acciones previas. "
+            "4) Dos o tres propuestas concretas. 5) Llamado a la acción y cierre.",
+            "Reglas: Markdown; 350-500 palabras; primera persona del plural "
+            "(\"la delegación de...\"); prosa para leer en voz alta, no listas largas; "
+            "mismo idioma de las especificaciones; no inventes datos verificables; usa "
+            "el contexto y cita cifras con su fuente entre paréntesis.",
+        ],
+    },
+    "press": {
+        "label": "Preguntas de prensa",
+        "instructions": [
+            "Prepara al delegado para una rueda de prensa hostil del comité.",
+            "Estructura: 8-10 preguntas realistas y difíciles, cada una con una respuesta "
+            "modelo de 2-4 frases en tono diplomático. Formato exacto: '### P: ...' "
+            "seguido de 'R: ...'.",
+            "Reglas: Markdown; mismo idioma de las especificaciones; 700-1000 palabras; "
+            "las respuestas deben defender la posición del país sin contradecir el "
+            "contexto; no inventes datos verificables.",
+        ],
+    },
+    "clauses": {
+        "label": "Cláusulas de resolución",
+        "instructions": [
+            "Redacta cláusulas para un PROYECTO DE RESOLUCIÓN del comité indicado.",
+            "Estructura: encabezado (Comité, Tema, Delegación); 5-7 cláusulas "
+            "preambulatorias en cursiva que empiecen con 'Recordando', 'Reafirmando', "
+            "'Observando', 'Destacando'; luego 8-12 cláusulas operativas numeradas que "
+            "empiecen con verbos de acción en presente ('Insta', 'Recomienda', 'Solicita', "
+            "'Alienta', 'Decide').",
+            "Reglas: formato ONU; Markdown; mismo idioma de las especificaciones; "
+            "700-1000 palabras; cada cláusula debe ser concreta (quién actúa, cómo se "
+            "financia y cómo se mide); no inventes datos verificables.",
+        ],
+    },
+}
+
+
+def build_prompt(spec, vault, styp, web="", mun="", kind="paper"):
+    spec_block = KINDS.get(kind, KINDS["paper"])
+    parts = list(spec_block["instructions"]) + ["", "=== ESPECIFICACIONES ===", spec]
     if mun:
         parts += ["", "=== BASE MUN QUITO (conferencias, comités y temas; RAG local) ===", mun[:5000]]
     if web:
@@ -548,7 +596,7 @@ def build_prompt(spec, vault, styp, web="", mun=""):
     return "\n".join(parts)
 
 
-def draft(spec, vault, styp, web="", on_token=None, model=None, mun=""):
+def draft(spec, vault, styp, web="", on_token=None, model=None, mun="", kind="paper"):
     chosen = model or MODEL
     headers = {"Content-Type": "application/json"}
     if isinstance(chosen, str) and chosen.startswith("or:"):
@@ -565,7 +613,7 @@ def draft(spec, vault, styp, web="", on_token=None, model=None, mun=""):
         "model": chosen,
         "messages": [
             {"role": "system", "content": SYSTEM},
-            {"role": "user", "content": build_prompt(spec, vault, styp, web, mun)},
+            {"role": "user", "content": build_prompt(spec, vault, styp, web, mun, kind)},
         ],
         "temperature": 0.6,
         "max_tokens": 4096,
@@ -704,8 +752,47 @@ def google_publish(title, markdown, pdf_path):
     return out
 
 
+def count_words(md):
+    return len(re.findall(r"\S+", md or ""))
+
+
+def extract_urls(text, limit=12):
+    out, seen = [], set()
+    for u in re.findall(r"https?://[^\s)\]<>\"']+", text or ""):
+        u = u.rstrip(".,;:")
+        if u not in seen:
+            seen.add(u)
+            out.append(u)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def verify_links(urls, timeout=5):
+    """Comprueba que cada enlace citado responda; no bloquea el pipeline."""
+    def one(u):
+        try:
+            req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": NEWS_UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return {"url": u, "ok": r.status < 400, "status": r.status}
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 405, 429):
+                return {"url": u, "ok": True, "status": e.code, "note": "bloquea bots"}
+            return {"url": u, "ok": False, "status": e.code}
+        except Exception as e:
+            return {"url": u, "ok": False, "status": 0, "error": str(e)[:80]}
+
+    if not urls:
+        return []
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        return list(ex.map(one, urls))
+
+
 def run(data, emit):
     spec, source = read_spec(data.get("spec_text"), data.get("spec_path"))
+    kind = (data.get("kind") or "paper").strip().lower()
+    if kind not in KINDS:
+        kind = "paper"
     emit({"type": "step", "name": "spec", "status": "done", "detail": source})
 
     topic = (data.get("topic") or "").strip() or derive_title(spec, spec)
@@ -728,11 +815,22 @@ def run(data, emit):
 
     model = (data.get("model") or "").strip() or MODEL
     emit({"type": "step", "name": "draft", "status": "start", "detail": model})
-    md = draft(spec, vc, sc, web, on_token=lambda t: emit({"type": "token", "text": t}), model=model, mun=mun)
+    md = draft(spec, vc, sc, web, on_token=lambda t: emit({"type": "token", "text": t}),
+               model=model, mun=mun, kind=kind)
     if not md:
         raise RuntimeError("El modelo no devolvió texto.")
     title = (data.get("title") or "").strip() or derive_title(spec, md)
+    if kind != "paper":
+        title = f"{title} — {KINDS[kind]['label']}"
     emit({"type": "step", "name": "draft", "status": "done", "detail": f"{len(md)} car"})
+
+    emit({"type": "step", "name": "verify", "status": "start"})
+    words = count_words(md)
+    checks = verify_links(extract_urls(md))
+    dead = [c for c in checks if not c["ok"]]
+    emit({"type": "step", "name": "verify", "status": "done",
+          "detail": f"{words} palabras · {len(checks)} enlaces"
+                    + (f" · {len(dead)} caídos" if dead else " verificados")})
 
     emit({"type": "step", "name": "genoffice", "status": "start"})
     docs = make_docs(md, title)
@@ -748,10 +846,12 @@ def run(data, emit):
 
     emit({"type": "result", "data": {
         "title": title,
+        "kind": kind,
         "markdown": md,
         "model": model,
         "docs": docs,
         "styp": st,
         "google": g,
         "sources": {"mun": mun, "web": web},
+        "checks": {"words": words, "links": checks},
     }})

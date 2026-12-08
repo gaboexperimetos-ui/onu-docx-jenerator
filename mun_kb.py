@@ -140,6 +140,104 @@ def stats():
     return {"total": len(docs), "by_type": by, "path": PATH}
 
 
+_MARKERS = (
+    "Temas oficiales:",
+    "Agenda de debate oficial:",
+    "Topics:",
+    "Temas:",
+    "Casos oficiales:",
+    "Casos:",
+    "Situaciones:",
+)
+_STOPS = (" Presidencias:", " Presidencia:", " Contacto:", " No inventar")
+_EN = re.compile(
+    r"\b(the|of|and|to|with|for|on|in|measures|promoting|protection|prevention|"
+    r"rights|women|children|international|against|through)\b",
+    re.I,
+)
+
+
+def _is_english(text):
+    return len(_EN.findall(text or "")) >= 2
+
+
+def suggestions(limit=40):
+    """Temas reales por edición y comité, listos para el composer (sin inventar)."""
+    out = []
+    seen = set()
+    for d in _load():
+        if d["type"] != "edición":
+            continue
+        m = re.match(r"^(.*?)\s*\(([^)]*)\)\s*—\s*(.+)$", d["title"])
+        if not m:
+            continue
+        conference, when, committee = (x.strip() for x in m.groups())
+        year_m = re.search(r"(19|20)\d{2}", when)
+        year = year_m.group(0) if year_m else ""
+
+        text = d["text"]
+        pos, marker = -1, ""
+        for mk in _MARKERS:
+            i = text.find(mk)
+            if i >= 0 and (pos < 0 or i < pos):
+                pos, marker = i, mk
+        if pos < 0:
+            continue
+        rest = text[pos + len(marker):]
+        for stop in _STOPS:
+            j = rest.find(stop)
+            if j >= 0:
+                rest = rest[:j]
+
+        parts = re.split(r"(?:^|\s)\d\)\s*", rest)
+        items = [p for p in parts[1:]] if len(parts) > 1 else rest.split(";")
+        if len(items) <= 1 and ";" in rest:
+            items = rest.split(";")
+        for raw in items:
+            topic = re.sub(r"\s+", " ", raw).strip(" .;:-")
+            if len(topic) < 12:
+                continue
+            key = (committee.lower(), topic.lower())
+            if key in seen:
+                continue
+            seen.add(key)
+            lang = "inglés" if _is_english(topic) else "español"
+            conf = f"{conference} ({year})" if year else conference
+            spec = (
+                "Delegación: [elige un país]\n"
+                f"Comité: {committee}\n"
+                f"Tema: {topic}\n"
+                f"Conferencia: {conf}\n"
+                f"Idioma: {lang}\n"
+                "Extensión: 1000 palabras"
+            )
+            out.append({
+                "conference": conference,
+                "year": year,
+                "committee": committee,
+                "topic": topic,
+                "language": lang,
+                "url": d.get("url") or "",
+                "spec": spec,
+            })
+
+    out.sort(key=lambda s: -int(s["year"] or 0))
+
+    buckets, order = {}, []
+    for s in out:
+        key = (s["conference"], s["committee"])
+        if key not in buckets:
+            buckets[key] = []
+            order.append(key)
+        buckets[key].append(s)
+    interleaved = []
+    while any(buckets[k] for k in order):
+        for k in order:
+            if buckets[k]:
+                interleaved.append(buckets[k].pop(0))
+    return interleaved[:limit]
+
+
 if __name__ == "__main__":
     import sys
     q = " ".join(sys.argv[1:]) or "comités Quito"
